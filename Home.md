@@ -13,4 +13,3 @@
 ###### Este juego está diseñado para pasar el rato y no intenta copiar ni plagiar ningún otro juego, el código es 100% echo desde cero mediante c# como script principal y visual studio 2022 como editor, algunos ficheros .bat para mejorar la velocidad del juego, sobre todo cuando se tiene que abrir otra pestaña, que como no soy experto programando, los bosses externos son otras aplicaciones echas con el mismo código que el primero con algunas modificaciones.
 ##### En caso de que encuentre un error, no dudes en notificar el bug con pruebas al siguiente correo: report.killtheboss@soynashi.tk
 ##### En caso de necesitar ayuda puedes enviar un correo a: help.killtheboss@soynashi.tk
-shi.tk
